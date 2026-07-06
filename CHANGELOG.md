@@ -1,4 +1,7 @@
 # Changelog
+## v1.4.5
+  - Add support for assigning Nova tags to instances
+
 ## v1.4.4
   - Add ext_nets variable to assign an external network via dynmaic block
 

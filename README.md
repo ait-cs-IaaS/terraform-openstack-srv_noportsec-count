@@ -17,6 +17,7 @@ module "client_employees" {
   subnet = var.subnet
   userdatafile = "${path.module}/scripts/default.yml"
   volume_size = 20
+  tags = ["client", "employee"]
 }
 ```
 

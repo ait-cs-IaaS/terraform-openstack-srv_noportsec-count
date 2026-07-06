@@ -33,6 +33,12 @@ variable "tag" {
   default     = null
 }
 
+variable "tags" {
+  type        = list(string)
+  description = "Nova tags to assign to each instance"
+  default     = []
+}
+
 variable "metadata" {
   type        = map(string)
   description = "The metadata values to assign to the instance"
